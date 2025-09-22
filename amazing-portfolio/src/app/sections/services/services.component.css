@@ -1,0 +1,82 @@
+/* Base container styling */
+.applications-ethereal-bg {
+  padding: 6rem 0;
+  background: radial-gradient(circle, #5e001f, #2e000f);
+  color: #d4d4d4;
+  text-align: center;
+}
+
+.container-ethereal {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Section title */
+.section-title-ethereal {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #d8bfd8;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 10px rgba(216, 191, 216, 0.3);
+}
+
+/* Container for all categories */
+.toolkit-category-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* Individual category card/section */
+.toolkit-category {
+  background-color: rgba(94, 0, 31, 0.4);
+  backdrop-filter: blur(5px);
+  border-radius: 1rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  padding: 2rem;
+  flex: 1 1 20rem; /* Flex basis for responsive layout */
+  text-align: left;
+}
+
+.toolkit-category:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 0 30px rgba(216, 191, 216, 0.2), 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Category title */
+.category-title-ethereal {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #d8bfd8;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 5px rgba(216, 191, 216, 0.2);
+}
+
+/* List of tools */
+.tool-list-ethereal {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tool-list-ethereal li {
+  margin-bottom: 1rem;
+}
+
+.tool-list-ethereal h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #d8bfd8;
+}
+
+.tool-list-ethereal p {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.9rem;
+  color: #d4d4d4;
+  margin-top: 0.25rem;
+}

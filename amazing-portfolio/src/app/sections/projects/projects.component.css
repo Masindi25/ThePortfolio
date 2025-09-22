@@ -1,0 +1,68 @@
+/* Base container styling */
+.projects-ethereal-bg {
+    padding: 6rem 0;
+    background: radial-gradient(circle, #5e001f, #2e000f);
+    color: #d4d4d4;
+    text-align: center;
+  }
+  
+  .container-ethereal {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  
+  /* Project section title */
+  .section-title-ethereal {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #d8bfd8;
+    margin-bottom: 3rem;
+    text-shadow: 0 0 10px rgba(216, 191, 216, 0.3);
+  }
+  
+  /* Project cards */
+  .project-card-ethereal {
+    background-color: rgba(94, 0, 31, 0.4);
+    backdrop-filter: blur(5px);
+    border-radius: 1rem;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    position: relative;
+    transform: translateY(0);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  
+  .project-card-ethereal:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 30px rgba(216, 191, 216, 0.2), 0 10px 20px rgba(0, 0, 0, 0.4);
+  }
+  
+  /* Card image placeholder */
+  .project-card-ethereal img {
+    border-bottom: 1px solid rgba(216, 191, 216, 0.1);
+  }
+  
+  /* Card content */
+  .card-title-ethereal {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #d8bfd8;
+  }
+  
+  .card-text-ethereal {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: #d4d4d4;
+  }
+  
+  .card-link-ethereal {
+    color: #d8bfd8;
+    transition: color 0.3s ease;
+  }
+  
+  .card-link-ethereal:hover {
+    color: #fff;
+  }

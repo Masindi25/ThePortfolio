@@ -1,0 +1,43 @@
+/* How It Works (Ethereal theme) */
+.hiw-ethereal-bg {
+  padding: 6rem 0;
+  background: radial-gradient(circle, #3b0012, #1e0008);
+  color: #e7e0e6;
+}
+
+.hiw-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .hiw-cards { flex-direction: row; }
+}
+
+.hiw-card {
+  background-color: rgba(94, 0, 31, 0.35);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,.35);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.hiw-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 0 30px rgba(216,191,216,.2), 0 12px 24px rgba(0,0,0,.45);
+}
+
+.hiw-step {
+  width: 4rem; height: 4rem; border-radius: 9999px;
+  background: #b11a46;
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.25rem; margin: 0 auto 1rem;
+}
+
+.hiw-title { font-family: 'Playfair Display', serif; color: #d8bfd8; font-weight: 700; }
+.hiw-text { font-family: 'Playfair Display', serif; color: #d4d4d4; }

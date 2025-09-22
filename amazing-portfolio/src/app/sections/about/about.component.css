@@ -1,0 +1,49 @@
+.about-ethereal-bg {
+    padding: 6rem 0;
+    background: radial-gradient(circle, #5e001f, #2e000f); /* Matches the hero's background */
+    position: relative;
+    overflow: hidden;
+    color: #d4d4d4; /* A light grey to ensure readability */
+  }
+  
+  .container-ethereal {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    text-align: center;
+  }
+  
+  .about-card-ethereal {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 3rem;
+    border-radius: 1rem;
+    background-color: rgba(94, 0, 31, 0.4); /* A semi-transparent burgundy for a ghostly effect */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+  }
+  
+  .section-title-ethereal {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #d8bfd8; /* The dusty rose accent color */
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 10px rgba(216, 191, 216, 0.3); /* Soft glow effect */
+  }
+  
+  .section-text-ethereal {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #d4d4d4;
+    margin-bottom: 1.5rem;
+  }
+  
+  /* For smaller screens, adjust font sizes */
+  @media (max-width: 768px) {
+    .section-title-ethereal {
+      font-size: 2rem;
+    }
+  }

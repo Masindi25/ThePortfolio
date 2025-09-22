@@ -1,0 +1,70 @@
+/* Navigation Bar */
+.nav-ethereal {
+  width: 100%;
+  padding: 1.5rem 0;
+  background: rgba(46, 0, 15, 0.7);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  color: #fff;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+}
+
+.nav-container-ethereal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.nav-brand-ethereal {
+  text-decoration: none;
+  color: #d8bfd8;
+}
+
+.logo-text-ethereal {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav-links-ethereal {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links-ethereal a {
+  text-decoration: none;
+  color: #d4d4d4;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links-ethereal a:hover {
+  color: #d8bfd8;
+}
+
+.nav-cta-ethereal {
+  border: 1px solid #d8bfd8;
+  color: #d8bfd8;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-cta-ethereal:hover {
+  background-color: #d8bfd8;
+  color: #2e000f;
+}
